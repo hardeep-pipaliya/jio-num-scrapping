@@ -228,7 +228,7 @@ class JioAutomationGUI:
             options=options,
             headless=False,
             use_subprocess=True,
-            version_main=136,
+            version_main=142,
             desired_capabilities=d
         )
         return driver
